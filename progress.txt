@@ -1,0 +1,4 @@
+Completed:
+- Created server/Dockerfile for backend
+- Created client/Dockerfile for frontend
+- Created docker-compose.yml for MongoDB, server, and client to support "Docker containerization" task.
