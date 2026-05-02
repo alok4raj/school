@@ -1,0 +1,99 @@
+{
+  "app": {
+    "title": "India Schools Directory",
+    "subtitle": "National School Management System"
+  },
+  "nav": {
+    "search": "Search",
+    "map": "Map View",
+    "dashboard": "Dashboard",
+    "students": "Students",
+    "teachers": "Teachers",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "welcome": "Welcome"
+  },
+  "search": {
+    "title": "Find Government Schools",
+    "subtitle": "Search across {{count}} schools in India",
+    "placeholder": "Search by school name, district...",
+    "state": "State",
+    "district": "District",
+    "block": "Block",
+    "allStates": "All States",
+    "allDistricts": "All Districts",
+    "allBlocks": "All Blocks",
+    "results": "Results",
+    "noResults": "No schools found",
+    "showing": "Showing {{from}}-{{to}} of {{total}}",
+    "category": "Category",
+    "management": "Management"
+  },
+  "school": {
+    "details": "School Details",
+    "udiseCode": "UDISE Code",
+    "category": "Category",
+    "management": "Management",
+    "medium": "Medium",
+    "established": "Established",
+    "address": "Address",
+    "pincode": "Pincode",
+    "students": "Students",
+    "teachers": "Teachers",
+    "facilities": "Facilities",
+    "location": "Location",
+    "state": "State",
+    "district": "District",
+    "block": "Block",
+    "village": "Village",
+    "library": "Library",
+    "computerLab": "Computer Lab",
+    "playground": "Playground",
+    "drinkingWater": "Drinking Water",
+    "electricity": "Electricity",
+    "internet": "Internet",
+    "toiletBoys": "Boys Toilet",
+    "toiletGirls": "Girls Toilet",
+    "ramp": "Ramp Access",
+    "kitchen": "Mid-Day Meal Kitchen"
+  },
+  "dashboard": {
+    "title": "Analytics Dashboard",
+    "totalSchools": "Total Schools",
+    "totalStudents": "Total Students",
+    "totalTeachers": "Total Teachers",
+    "byState": "Schools by State",
+    "byCategory": "Schools by Category",
+    "byManagement": "Schools by Management"
+  },
+  "map": {
+    "title": "School Map",
+    "subtitle": "View schools on map"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full Name",
+    "loginBtn": "Sign In",
+    "registerBtn": "Create Account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "back": "Back",
+    "actions": "Actions",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page"
+  }
+}

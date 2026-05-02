@@ -1,0 +1,17 @@
+{
+  "name": "india-schools-platform",
+  "version": "1.0.0",
+  "description": "National directory and management system for government schools in India",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && node server.js",
+    "server:dev": "cd server && npx nodemon server.js",
+    "client": "cd client && npm run dev",
+    "seed": "cd server && node seed/seedSchools.js",
+    "build": "cd client && npm run build",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

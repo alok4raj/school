@@ -1,0 +1,99 @@
+{
+  "app": {
+    "title": "भारत स्कूल निर्देशिका",
+    "subtitle": "राष्ट्रीय स्कूल प्रबंधन प्रणाली"
+  },
+  "nav": {
+    "search": "खोजें",
+    "map": "मानचित्र",
+    "dashboard": "डैशबोर्ड",
+    "students": "छात्र",
+    "teachers": "शिक्षक",
+    "login": "लॉगिन",
+    "register": "रजिस्टर",
+    "logout": "लॉगआउट",
+    "welcome": "स्वागत"
+  },
+  "search": {
+    "title": "सरकारी स्कूल खोजें",
+    "subtitle": "भारत में {{count}} स्कूलों में खोजें",
+    "placeholder": "स्कूल का नाम, जिला द्वारा खोजें...",
+    "state": "राज्य",
+    "district": "जिला",
+    "block": "ब्लॉक",
+    "allStates": "सभी राज्य",
+    "allDistricts": "सभी जिले",
+    "allBlocks": "सभी ब्लॉक",
+    "results": "परिणाम",
+    "noResults": "कोई स्कूल नहीं मिला",
+    "showing": "{{from}}-{{to}} / {{total}} दिखा रहे हैं",
+    "category": "श्रेणी",
+    "management": "प्रबंधन"
+  },
+  "school": {
+    "details": "स्कूल विवरण",
+    "udiseCode": "UDISE कोड",
+    "category": "श्रेणी",
+    "management": "प्रबंधन",
+    "medium": "माध्यम",
+    "established": "स्थापित",
+    "address": "पता",
+    "pincode": "पिनकोड",
+    "students": "छात्र",
+    "teachers": "शिक्षक",
+    "facilities": "सुविधाएं",
+    "location": "स्थान",
+    "state": "राज्य",
+    "district": "जिला",
+    "block": "ब्लॉक",
+    "village": "गांव",
+    "library": "पुस्तकालय",
+    "computerLab": "कंप्यूटर लैब",
+    "playground": "खेल का मैदान",
+    "drinkingWater": "पीने का पानी",
+    "electricity": "बिजली",
+    "internet": "इंटरनेट",
+    "toiletBoys": "लड़कों का शौचालय",
+    "toiletGirls": "लड़कियों का शौचालय",
+    "ramp": "रैंप सुविधा",
+    "kitchen": "मिड-डे मील रसोई"
+  },
+  "dashboard": {
+    "title": "विश्लेषण डैशबोर्ड",
+    "totalSchools": "कुल स्कूल",
+    "totalStudents": "कुल छात्र",
+    "totalTeachers": "कुल शिक्षक",
+    "byState": "राज्यवार स्कूल",
+    "byCategory": "श्रेणीवार स्कूल",
+    "byManagement": "प्रबंधनवार स्कूल"
+  },
+  "map": {
+    "title": "स्कूल मानचित्र",
+    "subtitle": "मानचित्र पर स्कूल देखें"
+  },
+  "auth": {
+    "login": "लॉगिन",
+    "register": "रजिस्टर",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "name": "पूरा नाम",
+    "loginBtn": "साइन इन",
+    "registerBtn": "खाता बनाएं",
+    "noAccount": "खाता नहीं है?",
+    "hasAccount": "पहले से खाता है?"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "error": "कुछ गलत हो गया",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "delete": "हटाएं",
+    "edit": "संपादित करें",
+    "create": "बनाएं",
+    "back": "वापस",
+    "actions": "कार्रवाई",
+    "previous": "पिछला",
+    "next": "अगला",
+    "page": "पृष्ठ"
+  }
+}
